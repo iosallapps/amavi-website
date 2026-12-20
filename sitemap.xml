@@ -56,4 +56,312 @@
     <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/terms.html"/>
   </url>
+  <url>
+    <loc>https://amaviapp.com/guides/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/ro/ghiduri/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/es/guides/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/pt-br/guides/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/fr/guides/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/de/guides/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/id/guides/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/guides/track-period-iphone/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/track-period-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calendar-menstrual-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/track-period-iphone/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/ro/ghiduri/calendar-menstrual-iphone/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/track-period-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calendar-menstrual-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/track-period-iphone/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/guides/how-to-calculate-ovulation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calcul-ovulatie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/calcular-ovulacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/calcular-ovulacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/calcul-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/eisprung-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-ovulasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/ro/ghiduri/calcul-ovulatie/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calcul-ovulatie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/calcular-ovulacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/calcular-ovulacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/calcul-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/eisprung-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-ovulasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/es/guides/calcular-ovulacion/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calcul-ovulatie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/calcular-ovulacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/calcular-ovulacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/calcul-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/eisprung-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-ovulasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/pt-br/guides/calcular-ovulacao/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calcul-ovulatie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/calcular-ovulacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/calcular-ovulacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/calcul-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/eisprung-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-ovulasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/fr/guides/calcul-ovulation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calcul-ovulatie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/calcular-ovulacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/calcular-ovulacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/calcul-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/eisprung-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-ovulasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/de/guides/eisprung-berechnen/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calcul-ovulatie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/calcular-ovulacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/calcular-ovulacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/calcul-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/eisprung-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-ovulasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/id/guides/cara-menghitung-ovulasi/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/calcul-ovulatie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/calcular-ovulacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/calcular-ovulacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/calcul-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/eisprung-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-ovulasi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/how-to-calculate-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/guides/fertile-window/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/fertile-window/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/zile-fertile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/dias-fertiles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/periodo-fertil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/periode-de-fertilite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-masa-subur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/fertile-window/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/ro/ghiduri/zile-fertile/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/fertile-window/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/zile-fertile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/dias-fertiles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/periodo-fertil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/periode-de-fertilite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-masa-subur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/fertile-window/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/es/guides/dias-fertiles/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/fertile-window/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/zile-fertile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/dias-fertiles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/periodo-fertil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/periode-de-fertilite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-masa-subur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/fertile-window/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/pt-br/guides/periodo-fertil/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/fertile-window/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/zile-fertile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/dias-fertiles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/periodo-fertil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/periode-de-fertilite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-masa-subur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/fertile-window/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/fr/guides/periode-de-fertilite/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/fertile-window/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/zile-fertile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/dias-fertiles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/periodo-fertil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/periode-de-fertilite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-masa-subur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/fertile-window/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/fertile-window/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/zile-fertile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/dias-fertiles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/periodo-fertil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/periode-de-fertilite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-masa-subur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/fertile-window/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/id/guides/cara-menghitung-masa-subur/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/fertile-window/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/zile-fertile/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://amaviapp.com/es/guides/dias-fertiles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://amaviapp.com/pt-br/guides/periodo-fertil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amaviapp.com/fr/guides/periode-de-fertilite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://amaviapp.com/de/guides/fruchtbare-tage-berechnen/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://amaviapp.com/id/guides/cara-menghitung-masa-subur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/fertile-window/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/guides/when-is-my-next-period/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/when-is-my-next-period/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/cand-vine-menstruatia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/when-is-my-next-period/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/ro/ghiduri/cand-vine-menstruatia/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/when-is-my-next-period/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/cand-vine-menstruatia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/when-is-my-next-period/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/guides/irregular-periods-tracking/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/irregular-periods-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/ciclu-menstrual-neregulat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/irregular-periods-tracking/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/ro/ghiduri/ciclu-menstrual-neregulat/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/irregular-periods-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/ciclu-menstrual-neregulat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/irregular-periods-tracking/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/guides/track-ovulation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/track-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/test-ovulatie-temperatura-bazala/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/track-ovulation/"/>
+  </url>
+  <url>
+    <loc>https://amaviapp.com/ro/ghiduri/test-ovulatie-temperatura-bazala/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amaviapp.com/guides/track-ovulation/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://amaviapp.com/ro/ghiduri/test-ovulatie-temperatura-bazala/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amaviapp.com/guides/track-ovulation/"/>
+  </url>
 </urlset>

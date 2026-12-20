@@ -13,7 +13,9 @@
         if (!fixed) return;
         var q = new URLSearchParams(location.search).get('lang');
         var want = (q === 'ro' || q === 'en') ? q : read();
-        if (want && want !== fixed) {
+        // Only the EN/RO pair follows the stored choice: a guide in a third language
+        // (es, fr, ...) is a page the visitor picked on purpose.
+        if (want && want !== fixed && (fixed === 'en' || fixed === 'ro')) {
             var url = altUrl(want);
             if (url) { location.replace(url); return; }
         }

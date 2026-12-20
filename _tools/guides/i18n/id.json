@@ -1,0 +1,59 @@
+{
+  "ui": {
+    "skip": "Langsung ke konten utama",
+    "updated": "Diperbarui",
+    "date": "20 Desember 2026",
+    "cta_h2": "Siklus Anda, <em>lebih dipahami.</em>",
+    "cta_lede": "Amavi adalah aplikasi pencatat haid dan siklus untuk iPhone: catat haid dengan sekali ketuk, lalu lihat perkiraan haid berikutnya, masa subur, dan ovulasi Anda. Tanpa akun, dan catatan Anda tetap di iPhone Anda. Gratis diunduh.",
+    "download": "Unduh di App Store",
+    "more_guides": "Panduan lainnya",
+    "read_guide": "Baca panduan",
+    "crumb_guides": "Panduan",
+    "crumb_aria": "Jejak navigasi",
+    "langs_label": "Juga tersedia dalam",
+    "langs_aria": "Bahasa",
+    "nav": "Panduan",
+    "og_alt": "Aplikasi pencatat haid Amavi di iPhone.",
+    "safety": "Panduan ini berisi informasi umum, bukan nasihat medis. Tanggal siklus dari kalender atau aplikasi apa pun hanyalah perkiraan. Konsultasikan kesehatan Anda dengan dokter atau dokter kandungan."
+  },
+  "chrome": {
+    "A private period and cycle tracker for iPhone. Your logs stay on your phone.": "Aplikasi pencatat haid dan siklus yang menjaga privasi Anda di iPhone. Catatan Anda tetap tersimpan di ponsel Anda.",
+    "Consumer health data": "Data kesehatan konsumen",
+    "FAQ": "FAQ",
+    "Features": "Fitur",
+    "Guides": "Panduan",
+    "Legal": "Legal",
+    "Made by Visto Apps": "Dibuat oleh Visto Apps",
+    "Main": "Menu utama",
+    "More apps by Visto Apps": "Aplikasi lain dari Visto Apps",
+    "Privacy": "Privasi",
+    "Privacy Policy": "Kebijakan Privasi",
+    "Support": "Bantuan",
+    "Terms": "Ketentuan",
+    "Terms of Use": "Ketentuan Penggunaan",
+    "Toggle menu": "Buka atau tutup menu",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. Amavi is not a medical device and does not replace a doctor.": "© 2026 Visto Apps, merek milik Darius Cirjan. Amavi bukan alat medis dan tidak menggantikan dokter."
+  },
+  "index": {
+    "title": "Panduan Haid, Ovulasi, dan Masa Subur | Amavi",
+    "desc": "Panduan langkah demi langkah cara menghitung masa subur dan ovulasi: rumus sederhana, tabel menurut lama siklus, dan batas perkiraannya.",
+    "h1": "Panduan haid dan siklus",
+    "lede": "Jawaban yang jelas dan bertahap untuk pertanyaan seputar siklus yang paling sering dicari. Setiap panduan dimulai dengan cara gratis, cukup dengan pena dan kalender, lalu menunjukkan bagaimana Amavi melakukannya untuk Anda. Setiap tanggal di sini hanyalah perkiraan, bukan nasihat medis."
+  },
+  "guides": {
+    "how-to-calculate-ovulation": {
+      "slug": "cara-menghitung-ovulasi",
+      "title": "Cara Menghitung Ovulasi: Kapan Hari Ovulasi Anda?",
+      "desc": "Cara menghitung ovulasi dari lama siklus Anda: rumus sederhana, tabel untuk siklus 21 sampai 35 hari, dan mengapa hasilnya hanya perkiraan.",
+      "h1": "Cara menghitung hari ovulasi Anda",
+      "card": "Rumus dari lama siklus Anda, tabel untuk setiap siklus 21 sampai 35 hari, dan batas-batasnya."
+    },
+    "fertile-window": {
+      "slug": "cara-menghitung-masa-subur",
+      "title": "Cara Menghitung Masa Subur: Kapan Masa Subur Anda?",
+      "desc": "Masa subur adalah lima hari sebelum ovulasi ditambah hari ovulasi. Cara menghitung masa subur dari siklus Anda, dengan contoh siklus 28 dan 30 hari.",
+      "h1": "Kapan masa subur Anda? Begini cara menghitungnya",
+      "card": "Enam hari mana yang dihitung, cara menemukannya dalam siklus Anda, dan hari dengan peluang terbesar."
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ui": {
+    "skip": "Aller au contenu principal",
+    "updated": "Mis à jour le",
+    "date": "20 décembre 2026",
+    "cta_h2": "Votre cycle, <em>enfin clair.</em>",
+    "cta_lede": "Amavi est une app de suivi des règles et du cycle pour iPhone : notez vos règles d’un geste et voyez vos prochaines règles, votre période de fertilité et votre ovulation sous forme d’estimations. Sans compte, et vos données restent sur votre iPhone. Téléchargement gratuit.",
+    "download": "Télécharger dans l’App Store",
+    "more_guides": "Autres guides",
+    "read_guide": "Lire le guide",
+    "crumb_guides": "Guides",
+    "crumb_aria": "Fil d’Ariane",
+    "langs_label": "Aussi en",
+    "langs_aria": "Langues",
+    "nav": "Guides",
+    "og_alt": "L’app de suivi des règles Amavi sur un iPhone.",
+    "safety": "Ce guide donne des informations générales, pas un avis médical. Les dates du cycle calculées par un calendrier ou une app sont des estimations. Pour votre santé, parlez-en à votre médecin ou à votre gynécologue."
+  },
+  "chrome": {
+    "A private period and cycle tracker for iPhone. Your logs stay on your phone.": "Une app privée de suivi des règles et du cycle pour iPhone. Vos données restent sur votre téléphone.",
+    "Consumer health data": "Données de santé des consommateurs",
+    "FAQ": "FAQ",
+    "Features": "Fonctions",
+    "Guides": "Guides",
+    "Legal": "Mentions légales",
+    "Made by Visto Apps": "Créé par Visto Apps",
+    "Main": "Principal",
+    "More apps by Visto Apps": "Autres apps de Visto Apps",
+    "Privacy": "Confidentialité",
+    "Privacy Policy": "Politique de confidentialité",
+    "Support": "Aide",
+    "Terms": "Conditions",
+    "Terms of Use": "Conditions d’utilisation",
+    "Toggle menu": "Ouvrir ou fermer le menu",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. Amavi is not a medical device and does not replace a doctor.": "© 2026 Visto Apps, la marque de Darius Cirjan. Amavi n’est pas un dispositif médical et ne remplace pas un médecin."
+  },
+  "index": {
+    "title": "Guides Amavi : ovulation et période de fertilité",
+    "desc": "Guides pas à pas pour calculer votre ovulation et connaître votre période de fertilité, avec un tableau par durée de cycle et leurs limites.",
+    "h1": "Guides sur le cycle",
+    "lede": "Des réponses claires, pas à pas, aux questions sur le cycle les plus recherchées. Chaque guide commence par le calcul à faire soi-même, avec un calendrier, puis montre comment Amavi s’en charge. Toutes les dates sont des estimations, pas un avis médical."
+  },
+  "guides": {
+    "how-to-calculate-ovulation": {
+      "slug": "calcul-ovulation",
+      "title": "Calcul ovulation : comment calculer son ovulation",
+      "desc": "Calcul de l’ovulation à partir de la durée de votre cycle : la formule simple, un tableau pour les cycles de 21 à 35 jours et ses limites.",
+      "h1": "Comment calculer son ovulation",
+      "card": "La formule à partir de la durée du cycle, un tableau pour chaque cycle de 21 à 35 jours et ses limites."
+    },
+    "fertile-window": {
+      "slug": "periode-de-fertilite",
+      "title": "Période de fertilité : comment la connaître",
+      "desc": "La période de fertilité, ce sont les cinq jours avant l’ovulation plus le jour J. Comment la calculer avec votre cycle, exemples à 28 et 30 jours.",
+      "h1": "Comment connaître sa période de fertilité ?",
+      "card": "Les six jours qui comptent, comment les trouver dans votre propre cycle et ceux où les chances sont les plus fortes."
+    }
+  }
+}

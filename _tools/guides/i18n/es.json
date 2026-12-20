@@ -1,0 +1,59 @@
+{
+  "ui": {
+    "skip": "Saltar al contenido principal",
+    "updated": "Actualizado el",
+    "date": "20 de diciembre de 2026",
+    "cta_h2": "Tu ciclo, <em>claro.</em>",
+    "cta_lede": "Amavi es un calendario menstrual para iPhone: registra tu periodo con un toque y ve tu próximo periodo, tus días fértiles y tu ovulación como estimaciones. Sin cuenta, y tus registros se quedan en tu iPhone. Descarga gratuita.",
+    "download": "Descargar en el App Store",
+    "more_guides": "Más guías",
+    "read_guide": "Leer la guía",
+    "crumb_guides": "Guías",
+    "crumb_aria": "Ruta de navegación",
+    "langs_label": "También en",
+    "langs_aria": "Idiomas",
+    "nav": "Guías",
+    "og_alt": "El calendario menstrual Amavi en un iPhone.",
+    "safety": "Esta guía ofrece información general, no consejo médico. Las fechas del ciclo de cualquier calendario o app son estimaciones. Para tu salud, consulta con tu médico o ginecólogo."
+  },
+  "chrome": {
+    "A private period and cycle tracker for iPhone. Your logs stay on your phone.": "Un calendario menstrual privado para iPhone. Tus registros se quedan en tu teléfono.",
+    "Consumer health data": "Datos de salud del consumidor",
+    "FAQ": "Preguntas",
+    "Features": "Funciones",
+    "Guides": "Guías",
+    "Legal": "Legal",
+    "Made by Visto Apps": "Creado por Visto Apps",
+    "Main": "Principal",
+    "More apps by Visto Apps": "Más apps de Visto Apps",
+    "Privacy": "Privacidad",
+    "Privacy Policy": "Política de privacidad",
+    "Support": "Ayuda",
+    "Terms": "Términos",
+    "Terms of Use": "Términos de uso",
+    "Toggle menu": "Abrir o cerrar el menú",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. Amavi is not a medical device and does not replace a doctor.": "© 2026 Visto Apps, la marca de Darius Cirjan. Amavi no es un producto sanitario y no sustituye a un médico."
+  },
+  "index": {
+    "title": "Guías Amavi: ovulación y días fértiles",
+    "desc": "Guías paso a paso para calcular tu ovulación y saber cuáles son tus días fértiles, con una tabla por duración del ciclo y por qué son estimaciones.",
+    "h1": "Guías sobre tu ciclo",
+    "lede": "Respuestas claras, paso a paso, a las preguntas sobre el ciclo que más se buscan. Cada guía empieza por la forma de calcularlo tú misma, con papel y un calendario, y luego muestra cómo lo hace Amavi. Todas las fechas son estimaciones, no consejo médico."
+  },
+  "guides": {
+    "how-to-calculate-ovulation": {
+      "slug": "calcular-ovulacion",
+      "title": "Cómo calcular tu ovulación: fórmula y tabla",
+      "desc": "Calcula tu día de ovulación con la duración de tu ciclo: la fórmula de cualquier calculadora de ovulación, una tabla de 21 a 35 días y sus límites.",
+      "h1": "Cómo calcular tu ovulación",
+      "card": "La fórmula a partir de la duración de tu ciclo, una tabla para cada ciclo de 21 a 35 días y sus límites."
+    },
+    "fertile-window": {
+      "slug": "dias-fertiles",
+      "title": "Días fértiles: cómo saber cuál es tu periodo fértil",
+      "desc": "Tus días fértiles son los cinco antes de la ovulación más el día de la ovulación. Cómo calcularlos con tu ciclo, con ejemplos de 28 y 30 días.",
+      "h1": "¿Cuáles son mis días fértiles?",
+      "card": "Qué seis días cuentan, cómo encontrarlos en tu propio ciclo y cuáles tienen más probabilidad."
+    }
+  }
+}

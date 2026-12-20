@@ -1,0 +1,59 @@
+{
+  "ui": {
+    "skip": "Zum Hauptinhalt springen",
+    "updated": "Aktualisiert am",
+    "date": "20. Dezember 2026",
+    "cta_h2": "Dein Zyklus, <em>verstanden.</em>",
+    "cta_lede": "Amavi ist ein Perioden- und Zyklustracker für das iPhone: Trag deine Periode mit einem Tipp ein und sieh deine nächste Periode, deine fruchtbaren Tage und deinen Eisprung als Schätzung. Kein Konto, und deine Einträge bleiben auf deinem iPhone. Kostenlos laden.",
+    "download": "Laden im App Store",
+    "more_guides": "Weitere Ratgeber",
+    "read_guide": "Zum Ratgeber",
+    "crumb_guides": "Ratgeber",
+    "crumb_aria": "Brotkrümelnavigation",
+    "langs_label": "Auch auf",
+    "langs_aria": "Sprachen",
+    "nav": "Ratgeber",
+    "og_alt": "Der Periodentracker Amavi auf einem iPhone.",
+    "safety": "Dieser Ratgeber bietet allgemeine Informationen und ersetzt keine ärztliche Beratung. Zyklusdaten aus jedem Kalender und jeder App sind Schätzungen. Sprich bei Fragen zu deiner Gesundheit mit deiner Ärztin, deinem Arzt oder deiner Frauenärztin."
+  },
+  "chrome": {
+    "A private period and cycle tracker for iPhone. Your logs stay on your phone.": "Ein privater Perioden- und Zyklustracker für das iPhone. Deine Einträge bleiben auf deinem Handy.",
+    "Consumer health data": "Gesundheitsdaten von Verbrauchern",
+    "FAQ": "FAQ",
+    "Features": "Funktionen",
+    "Guides": "Ratgeber",
+    "Legal": "Rechtliches",
+    "Made by Visto Apps": "Entwickelt von Visto Apps",
+    "Main": "Hauptmenü",
+    "More apps by Visto Apps": "Weitere Apps von Visto Apps",
+    "Privacy": "Datenschutz",
+    "Privacy Policy": "Datenschutzerklärung",
+    "Support": "Support",
+    "Terms": "Nutzungsbedingungen",
+    "Terms of Use": "Nutzungsbedingungen",
+    "Toggle menu": "Menü ein- oder ausblenden",
+    "© 2026 Visto Apps, the brand of Darius Cirjan. Amavi is not a medical device and does not replace a doctor.": "© 2026 Visto Apps, die Marke von Darius Cirjan. Amavi ist kein Medizinprodukt und ersetzt keinen Arztbesuch."
+  },
+  "index": {
+    "title": "Ratgeber zu Periode, Eisprung und fruchtbaren Tagen",
+    "desc": "Eisprung berechnen und fruchtbare Tage bestimmen, Schritt für Schritt: mit Formel, Tabelle nach Zykluslänge und ehrlichem Blick auf die Grenzen.",
+    "h1": "Ratgeber zu Periode und Zyklus",
+    "lede": "Klare Antworten Schritt für Schritt auf die Zyklusfragen, die am häufigsten gestellt werden. Jeder Ratgeber zeigt zuerst, wie du es selbst mit Stift und Kalender ausrechnest, und dann, wie Amavi das für dich übernimmt. Jedes Datum hier ist eine Schätzung und keine ärztliche Beratung."
+  },
+  "guides": {
+    "how-to-calculate-ovulation": {
+      "slug": "eisprung-berechnen",
+      "title": "Eisprung berechnen: So findest du deinen Eisprungtag",
+      "desc": "Eisprung berechnen aus deiner Zykluslänge: die einfache Formel, eine Tabelle für Zyklen von 21 bis 35 Tagen und warum es nur eine Schätzung ist.",
+      "h1": "Eisprung berechnen: So findest du deinen Eisprungtag",
+      "card": "Die Formel aus deiner Zykluslänge, eine Tabelle für jeden Zyklus von 21 bis 35 Tagen und ihre Grenzen."
+    },
+    "fertile-window": {
+      "slug": "fruchtbare-tage-berechnen",
+      "title": "Fruchtbare Tage berechnen: Wann bist du fruchtbar?",
+      "desc": "Fruchtbar sind die fünf Tage vor dem Eisprung plus der Tag selbst. So berechnest du deine fruchtbaren Tage, mit Beispielen für 28 und 30 Tage.",
+      "h1": "Wann sind meine fruchtbaren Tage?",
+      "card": "Welche sechs Tage zählen, wie du sie in deinem Zyklus findest und an welchen Tagen die Chance am größten ist."
+    }
+  }
+}
