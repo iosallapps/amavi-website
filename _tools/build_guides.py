@@ -31,8 +31,8 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://amaviapp.com"
 APP_ID = "6833096412"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261221a"
-JS_V = "20261221a"
+CSS_V = "20261222a"
+JS_V = "20261222a"
 LASTMOD = "2026-12-20"
 ORG_ID = "https://vistoapps.com/#org"
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Visto Apps", "url": "https://vistoapps.com"}
@@ -374,8 +374,6 @@ def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, curren
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="theme-color" content="#501950" data-scrolled="#1b0b26">
     <meta name="apple-mobile-web-app-title" content="Amavi">
-    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css?v={CSS_V}">
     <script type="application/ld+json">{ld}</script>
     <script src="/animations.js?v={JS_V}" defer></script>
