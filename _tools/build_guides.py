@@ -31,7 +31,17 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://amaviapp.com"
 APP_ID = "6833096412"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261229a"
+CSS_V = "20261229b"
+# One campaign per page type, so Apple's privacy threshold does not hide the numbers.
+CT = "web-guide"
+BADGE_W40 = {"de": 119.66, "en": 119.66, "es": 119.66, "fr": 126.51, "id": 119.66, "pt-BR": 119.66, "ro": 119.66}
+BADGE_ALT = {"de": "Laden im App Store",
+             "en": "Download on the App Store",
+             "es": "Descárgalo en el App Store",
+             "fr": "Télécharger dans l’App Store",
+             "id": "Unduh di App Store",
+             "pt-BR": "Baixar na App Store",
+             "ro": "Descarcă din App Store"}
 JS_V = "20261222a"
 LASTMOD = "2026-12-20"
 ORG_ID = "https://vistoapps.com/#org"
@@ -56,42 +66,36 @@ GUIDES = {
         "desc": "Track your period on iPhone for free with Cycle Tracking in the Health app, or with a period tracker app, and see your next period coming.",
         "h1": "How to track your period on iPhone",
         "card": "Cycle Tracking in the Health app, step by step, and what a period tracker app adds.",
-        "ct": "g-track-period",
     },
     "how-to-calculate-ovulation": {
         "title": "How to Calculate Your Ovulation Day",
         "desc": "Work out your likely ovulation day from your cycle length: the simple formula, a table for 21 to 35 day cycles, and why it is only an estimate.",
         "h1": "How to calculate your ovulation day",
         "card": "The formula from your cycle length, a table for every cycle from 21 to 35 days, and its limits.",
-        "ct": "g-ovulation",
     },
     "fertile-window": {
         "title": "When Is My Fertile Window? How to Work It Out",
         "desc": "Your fertile window is the five days before ovulation plus ovulation day. How to work it out from your cycle, with examples for 28 and 30 days.",
         "h1": "When is my fertile window?",
         "card": "Which six days count, how to find them in your own cycle, and the days with the best chance.",
-        "ct": "g-fertile-window",
     },
     "when-is-my-next-period": {
         "title": "When Is My Next Period? How to Calculate It",
         "desc": "Calculate when your next period is due from the first day of your last one and your cycle length, and when a late period is worth a test.",
         "h1": "When is my next period?",
         "card": "Count from the first day of your last period, use your own average, and know what late means.",
-        "ct": "g-next-period",
     },
     "irregular-periods-tracking": {
         "title": "How to Track Irregular Periods and Ovulation",
         "desc": "Track irregular periods so the predictions get better: what counts as irregular, how to log it, ovulation signs to watch, and when to see a doctor.",
         "h1": "How to track irregular periods",
         "card": "What irregular means, how to log it so forecasts improve, and when it is worth seeing a doctor.",
-        "ct": "g-irregular",
     },
     "track-ovulation": {
         "title": "How to Track Ovulation: Tests and Temperature",
         "desc": "Track ovulation with LH test strips and basal body temperature: when to test, how to read a positive, how to take your temperature and log both.",
         "h1": "How to track ovulation with tests and temperature",
         "card": "When to use ovulation tests, how to read them, and how a temperature rise confirms ovulation.",
-        "ct": "g-track-ovulation",
     },
 }
 EN_UI = {
@@ -189,9 +193,15 @@ def alternates(slug):
     return alts + [("x-default", guide_url(slug, "en"))]
 
 
-def store_link(ct):
-    assert len(ct) <= 40, ct
-    return f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=127986706&amp;ct={ct}&amp;mt=8"
+def store_link():
+    return f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=127986706&amp;ct={CT}&amp;mt=8"
+
+
+def store_badge(lang, height):
+    """Apple's official badge in the page language."""
+    width = round(BADGE_W40[lang] * height / 40)
+    return f'<img src="/img/badges/app-store-black-{lang}.svg" width="{width}" height="{height}" alt="{esc(BADGE_ALT[lang])}">'
+
 
 
 def check_meta(title, desc, lang):
@@ -234,7 +244,7 @@ def patch_site_pages():
 
 
 # ---------- header and footer for guide pages ----------
-def site_chrome(lang, current, ct):
+def site_chrome(lang, current):
     """Header and footer of the support page of en or ro, with root-absolute links. Other
     languages take the English chrome with its labels translated and the EN/RO button removed."""
     src = ROOT / ("ro/support.html" if lang == "ro" else "support.html")
@@ -273,8 +283,9 @@ def site_chrome(lang, current, ct):
         if current and tag == "header":
             gp = guide_path(None, lang)
             block = re.sub(rf'(<a href="{re.escape(gp)}")', r'\1 aria-current="page"', block, count=1)
-        # the header App Store button carries this page's own campaign token
-        block = re.sub(r"(&ct=)[^&\"]+(?=&mt=8\" class=\"btn-glow nav-get\")", lambda m: m.group(1) + ct, block)
+        # the header badge is in this page's language and carries the guide campaign
+        block = re.sub(r'<img src="/img/badges/[^>]*>', lambda m: store_badge(lang, 40), block)
+        block = re.sub(r"(&ct=)[^&\"]+", lambda m: m.group(1) + CT, block)
         parts.append(block)
     return parts
 
@@ -318,23 +329,22 @@ def lang_switcher(slug, lang):
             f'<ul>{"".join(items)}</ul></nav>')
 
 
-APPLE_SVG = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg>')
 
 
-def cta(lang, ct):
+def cta(lang):
     u = ui(lang)
     return f"""
             <section class="guide-cta" aria-labelledby="cta-title">
                 <h2 id="cta-title">{u["cta_h2"]}</h2>
                 <p>{esc(u["cta_lede"])}</p>
-                <a class="btn-glow" href="{store_link(ct)}" rel="noopener">{APPLE_SVG}<span>{esc(u["download"])}</span></a>
+                <a class="store-badge" href="{store_link()}" rel="noopener">{store_badge(lang, 52)}</a>
                 <p class="guide-safety">{esc(u["safety"])}</p>
             </section>"""
 
 
-def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, current, ct):
+def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, current):
     check_meta(title, desc, lang)
-    header, footer = site_chrome(lang, current, ct)
+    header, footer = site_chrome(lang, current)
     u = ui(lang)
     alt_links = "\n".join(f'    <link rel="alternate" hreflang="{h}" href="{a}">' for h, a in alts)
     others = [LOCALE[l] for l, _ in alts if l not in ("x-default", lang)]
@@ -419,7 +429,6 @@ def build_lang(lang):
         url = guide_url(slug, lang)
         body = localize_links((SRC / lang / f"{slug}.html").read_text().strip(), lang)
         others = slugs[i + 1:] + slugs[:i]
-        ct = f'{GUIDES[slug]["ct"]}-{lang.lower()}'
         related = ""
         if others:
             related = f"""
@@ -431,7 +440,7 @@ def build_lang(lang):
             {updated}
             {lang_switcher(slug, lang)}
 {body}
-{cta(lang, ct)}{related}"""
+{cta(lang)}{related}"""
         graph = [{"@type": "Article", "@id": url + "#article", "headline": g["h1"], "description": g["desc"],
                   "inLanguage": lang, "datePublished": LASTMOD, "dateModified": LASTMOD, "mainEntityOfPage": url,
                   "image": BASE + "/og-image.jpg", "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
@@ -446,7 +455,7 @@ def build_lang(lang):
         crumbs = [("Amavi", home), (u["crumb_guides"], guide_url(None, lang)), (g["h1"], url)]
         out = ROOT / guide_path(slug, lang).strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(render(lang, g["title"], g["desc"], url, alternates(slug), graph, crumbs, article, "article", False, ct))
+        out.write_text(render(lang, g["title"], g["desc"], url, alternates(slug), graph, crumbs, article, "article", False))
         written.append(out)
 
     gi = GUIDES_INDEX if lang == "en" else I18N[lang]["index"]
@@ -455,7 +464,7 @@ def build_lang(lang):
             {lang_switcher(None, lang)}
             <p class="guide-lede">{esc(gi["lede"])}</p>
             {guide_cards(slugs, "h2", lang)}
-{cta(lang, "guides-" + lang.lower())}"""
+{cta(lang)}"""
     graph = [{"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": gi["title"], "inLanguage": lang,
               "publisher": {"@id": ORG_ID},
               "mainEntity": {"@type": "ItemList", "itemListElement": [
@@ -464,7 +473,7 @@ def build_lang(lang):
     out = ROOT / guide_path(None, lang).strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render(lang, gi["title"], gi["desc"], url, alternates(None), graph,
-                          [("Amavi", home), (u["crumb_guides"], url)], article, "website", True, "guides-" + lang.lower()))
+                          [("Amavi", home), (u["crumb_guides"], url)], article, "website", True))
     written.append(out)
     return written
 
@@ -526,8 +535,6 @@ def patch_llms():
 def main():
     for slug, g in GUIDES.items():
         check_meta(g["title"], g["desc"], "en")
-    cts = [g["ct"] for g in GUIDES.values()]
-    assert len(set(cts)) == len(cts)
     patch_site_pages()
     written = []
     for lang in guide_langs():

@@ -2,7 +2,7 @@
 """QA for the built guides.   python3 _tools/check_guides.py
 Checks every guide page (and the two home pages) for: em/en dashes in visible text, the words
 Pro/Premium, prices, competitor-free store links, JSON-LD that parses, title and description
-lengths, unique ct tokens of at most 40 characters, internal links that resolve, reciprocal
+lengths, the page type's ct token (web-guide or web-home), internal links that resolve, reciprocal
 hreflang, no <header>/<footer> inside the article, and the health wording rules (App Review 1.4.1):
 no contraception / birth control / prevent or avoid pregnancy wording in any language, no
 sex-selection intent, no brands of other cycle apps, ovulation tests or health sites."""
@@ -19,7 +19,6 @@ HEALTH = re.compile(r"contracep|anticoncep|birth control|prevent(ing)? (a )?preg
 # Cycle apps, ovulation test makers and health sites seen in the Suggest data.
 BRANDS = re.compile(r"\b(Clearblue|BabyCenter|Paula|Lilly|Libresse|Catena|HiPP|Femibion|Flo|Clue|Natural Cycles|Ovia|Stardust|Tua Saúde|Folio|onmeda|klikdokter|Luvizhea|magicmaman|Tonica|Barza|Rossmann|kidsgo|Super ?Mama|Halodoc|Alodokter|WebMD)\b", re.I)
 errors = []
-cts = {}
 hreflang = {}
 
 
@@ -91,12 +90,10 @@ for p in pages + homes:
         hreflang[canon] = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', doc))
         if hreflang[canon].get(lang) != canon:
             err(p, "hreflang does not list itself")
+    want = "web-guide" if {"guides", "ghiduri"} & set(p.parts) else "web-home"
     for ct in re.findall(r"[?&](?:amp;)?ct=([^&\"]+)", doc):
-        if len(ct) > 40:
-            err(p, f"ct too long: {ct}")
-        if ct in cts and cts[ct] != p:
-            err(p, f"ct {ct} also on {cts[ct].relative_to(ROOT)}")
-        cts[ct] = p
+        if ct != want:
+            err(p, f"ct {ct}, expected {want}")
     for href in re.findall(r'href="(/[^"]*)"', doc):
         if not resolve(href):
             err(p, f"broken link {href}")
@@ -111,6 +108,6 @@ for canon, alts in hreflang.items():
         elif back != alts:
             err(ROOT / "guides", f"{canon}: hreflang set differs on {url}")
 
-print(f"pages: {len(pages)} guide pages + {len(homes)} homes, ct tokens: {len(cts)}")
+print(f"pages: {len(pages)} guide pages + {len(homes)} homes")
 print("\n".join(errors) if errors else "errors: 0")
 sys.exit(1 if errors else 0)
