@@ -316,3 +316,14 @@ footer { position: relative; margin-top: 20px; background: rgba(16, 6, 24, .6); 
   .guides-teaser { padding: 46px 0; }
 }
 /* guides:end */
+
+/* header-get:start  small screens: the App Store button stays in the sticky header */
+header .nav-get { display: none; }
+@media (max-width: 900px) {
+  header .nav-get { display: inline-flex; flex: none; min-height: 42px; padding: 0 18px; font-size: 14.5px; white-space: nowrap; }
+}
+@media (max-width: 374px) {
+  header .container { gap: 10px; }
+  header .nav-get { padding: 0 13px; font-size: 13.5px; }
+}
+/* header-get:end */

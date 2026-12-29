@@ -31,7 +31,7 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://amaviapp.com"
 APP_ID = "6833096412"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261222a"
+CSS_V = "20261229a"
 JS_V = "20261222a"
 LASTMOD = "2026-12-20"
 ORG_ID = "https://vistoapps.com/#org"
@@ -234,7 +234,7 @@ def patch_site_pages():
 
 
 # ---------- header and footer for guide pages ----------
-def site_chrome(lang, current):
+def site_chrome(lang, current, ct):
     """Header and footer of the support page of en or ro, with root-absolute links. Other
     languages take the English chrome with its labels translated and the EN/RO button removed."""
     src = ROOT / ("ro/support.html" if lang == "ro" else "support.html")
@@ -273,6 +273,8 @@ def site_chrome(lang, current):
         if current and tag == "header":
             gp = guide_path(None, lang)
             block = re.sub(rf'(<a href="{re.escape(gp)}")', r'\1 aria-current="page"', block, count=1)
+        # the header App Store button carries this page's own campaign token
+        block = re.sub(r"(&ct=)[^&\"]+(?=&mt=8\" class=\"btn-glow nav-get\")", lambda m: m.group(1) + ct, block)
         parts.append(block)
     return parts
 
@@ -330,9 +332,9 @@ def cta(lang, ct):
             </section>"""
 
 
-def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, current):
+def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, current, ct):
     check_meta(title, desc, lang)
-    header, footer = site_chrome(lang, current)
+    header, footer = site_chrome(lang, current, ct)
     u = ui(lang)
     alt_links = "\n".join(f'    <link rel="alternate" hreflang="{h}" href="{a}">' for h, a in alts)
     others = [LOCALE[l] for l, _ in alts if l not in ("x-default", lang)]
@@ -444,7 +446,7 @@ def build_lang(lang):
         crumbs = [("Amavi", home), (u["crumb_guides"], guide_url(None, lang)), (g["h1"], url)]
         out = ROOT / guide_path(slug, lang).strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(render(lang, g["title"], g["desc"], url, alternates(slug), graph, crumbs, article, "article", False))
+        out.write_text(render(lang, g["title"], g["desc"], url, alternates(slug), graph, crumbs, article, "article", False, ct))
         written.append(out)
 
     gi = GUIDES_INDEX if lang == "en" else I18N[lang]["index"]
@@ -462,7 +464,7 @@ def build_lang(lang):
     out = ROOT / guide_path(None, lang).strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render(lang, gi["title"], gi["desc"], url, alternates(None), graph,
-                          [("Amavi", home), (u["crumb_guides"], url)], article, "website", True))
+                          [("Amavi", home), (u["crumb_guides"], url)], article, "website", True, "guides-" + lang.lower()))
     written.append(out)
     return written
 
